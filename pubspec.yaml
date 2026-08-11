@@ -1,0 +1,14 @@
+name: http_service_finder
+description: >-
+  Sweeps the local network for an HTTP service and confirms its identity with a
+  matcher you define, instead of trusting an open port. Zero dependencies.
+version: 0.1.1
+repository: https://github.com/tegarnugroho/http_service_finder
+issue_tracker: https://github.com/tegarnugroho/http_service_finder/issues
+
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
